@@ -1,0 +1,9 @@
+=== HASIL PENGHITUNGAN TEKS ===
+
+Isi teks:
+siti noorsyifa aulia
+
+Jumlah Kata: 3
+Jumlah Karakter: 20
+Jumlah Kalimat: 1
+Jumlah Paragraf: 1
